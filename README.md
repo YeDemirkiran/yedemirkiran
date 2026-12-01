@@ -1,5 +1,5 @@
 # Hi, I'm Yaşam 👋
-I'm a 22-year-old software engineering student and a game developer from Turkey. 
+I'm a 22-year-old software engineer (C, C++, C#, Unity) from Istanbul, Turkey.
 
 ## About Me
 I began my software and game development journey when I was 12 years old. 10 years later, as of 2026, I keep coding and developing games every day.
@@ -10,7 +10,7 @@ I began my software and game development journey when I was 12 years old. 10 yea
 
 ## My Projects & Games
 ### Minishell
-<img src="https://user-images.githubusercontent.com/66511903/124838282-6ba85780-df7e-11eb-9f8a-42596efb1173.png" alt="42 Minishell" width="400"/>
+<img src="https://github.com/user-attachments/assets/e603b95c-ef12-41b8-9bbf-36f82ff477b6" alt="42 Minishell" width="400"/>
 
 <br>
 
