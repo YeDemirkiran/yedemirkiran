@@ -1,9 +1,5 @@
 # Hi, I'm Yaşam 👋
-I'm a 22-years-old software engineering student and a game developer from Turkey. 
-
-<img src="https://komarev.com/ghpvc/?username=YeDemirkiran&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/YeDemirkiran?style=flat&label=Followers" />
-<img src="https://img.shields.io/github/stars/YeDemirkiran?style=flat&label=Stars" />
+I'm a 22-year-old software engineering student and a game developer from Turkey. 
 
 ## About Me
 I began my software and game development journey when I was 12 years old. 10 years later, as of 2026, I keep coding and developing games every day.
@@ -20,7 +16,9 @@ I began my software and game development journey when I was 12 years old. 10 yea
 
 [![repo](https://img.shields.io/badge/Code-000?logo=github&logoColor=white)](https://github.com/YeDemirkiran/42-minishell)
 
-A small-scale Linux shell program, intended to mimic the original Bash. I handled the tokenizer, lexer, parser, and my teammate handled the system calls and the executor.
+A small-scale Linux shell program, intended to mimic the original Bash. I handled the tokenizer, lexer, parser, wildcards, variable parsing and my teammate handled the system calls, redirections, pipes, subshells, variable substitutions and the executor.
+<br>
+700+ commits over 3 months, the project was completed in Feburary 2026.
 
 <hr>
 
